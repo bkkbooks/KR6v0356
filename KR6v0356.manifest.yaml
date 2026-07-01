@@ -1,0 +1,108 @@
+canonical_identifier: bkk:krp/KR6v0356/v1
+canonical_location: https://kanripo.org/bkk/KR6v0356/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 密宗道次第論
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B10/B10n0057.xml
+    old_id: B10n0057
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0356_000.yaml, hash: 'sha256:6df2a293df456c2f06829b818d8194aca338c13a5eb228dcfaafffe213fe29ab'}
+  - {seq: 1, filename: KR6v0356_001.yaml, hash: 'sha256:cadfd4fb1aaea4cfc1e5ff37b796d8afb2b9f269c1c5b469f594ab864290319d'}
+  - {seq: 2, filename: KR6v0356_002.yaml, hash: 'sha256:c1361744bfcb224fb7369946393e82450c7dc2779926866a3e366e006ee19ebe'}
+  - {seq: 3, filename: KR6v0356_003.yaml, hash: 'sha256:d57b4ef180922c39f15a0f103d4cd870d8a8016b9eaa1ea86e6007f4d8fedc98'}
+  - {seq: 4, filename: KR6v0356_004.yaml, hash: 'sha256:ed80a81817069037c40f82b25014353ce5799bcba6ab5490856bbeb44c239b40'}
+  - {seq: 5, filename: KR6v0356_005.yaml, hash: 'sha256:caa0c702b5487a43395d84f9701fc3b3ea798c2c18bb59fa426381e81bda83eb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0356_000.markers.yaml, hash: 'sha256:daa0d640749053942dcef0b76bf6cef3329f280ca03e0de5dfbbf514216c21b2'}
+  - {seq: 1, role: markers, filename: assets/KR6v0356_001.markers.yaml, hash: 'sha256:ccf7da58b105c0314d771d526dba80016e54794ea160c989fc13553fdb959aed'}
+  - {seq: 2, role: markers, filename: assets/KR6v0356_002.markers.yaml, hash: 'sha256:bd132eabe9abd67b9c9d608471ee5101157fbbe04966095f28cf6a792301d2ab'}
+  - {seq: 3, role: markers, filename: assets/KR6v0356_003.markers.yaml, hash: 'sha256:bb63976a4990bc1a05dd943b98f0097a2ddc24e12fd8be6caf7914ecb935adeb'}
+  - {seq: 4, role: markers, filename: assets/KR6v0356_004.markers.yaml, hash: 'sha256:6e6ddbe9a3f6a9bff2ddf99904911fbdb35964576908340725b6fd6c3affa9f8'}
+  - {seq: 5, role: markers, filename: assets/KR6v0356_005.markers.yaml, hash: 'sha256:612678bb7d821ed14906d8d38e79097f7140ff6ea901d18dc71c94c2ccb33137'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0356_B_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序文
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0356_B_000-mulu-2
+    span:
+    - front
+    - 1361
+    - 1361
+  label: 本文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0356_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 7788
+  label: 密宗道次第論卷第一　　原名續部總建立廣釋
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0356_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 8556
+  label: 密宗道次第論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0356_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 9663
+  label: 密宗道次第論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0356_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 9833
+  label: 密宗道次第論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0356_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 9523
+  label: 密宗道次第論卷第五
+  type: juan
+  level: 1
+hash: sha256:5a53488e1fc1442be307ade3a784a87c04a42215ba32d7e2a800409d600810ee
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
