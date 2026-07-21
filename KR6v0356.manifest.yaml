@@ -18,14 +18,14 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0356_000.yaml, hash: 'sha256:eee6919e4de179f5163ca1bc9420518a886fbf927ac094af0b72adf6d38af44c'}
+  - {seq: 0, filename: KR6v0356_000.yaml, hash: 'sha256:3fa38d8cd8af6e7ae998644e8b1b47072767b5ae1291c5f97b48adb6f396e84d'}
   - {seq: 1, filename: KR6v0356_001.yaml, hash: 'sha256:b2d2e15f4e419e6e7b07edd18fbef3b5fd2218f02564f6e60903ba877f44e590'}
   - {seq: 2, filename: KR6v0356_002.yaml, hash: 'sha256:bba03d0ec01538a3ca0539f49d57705fe112b3bea654c147cd8f095d84f9d135'}
   - {seq: 3, filename: KR6v0356_003.yaml, hash: 'sha256:90953dcaaeb4459e265b4927b1c263aded442ad89c67c89398d3032601b71bfc'}
   - {seq: 4, filename: KR6v0356_004.yaml, hash: 'sha256:5bd0da50524836b0a45060a440e7c3e867f112adefc18aa05d1aec0a9a70e564'}
   - {seq: 5, filename: KR6v0356_005.yaml, hash: 'sha256:9fc8e970b6cf864f7b83957bf2343deb158350d0eb4559b3104da6cf35624e58'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0356_000.markers.yaml, hash: 'sha256:0e80c0dc13be3787f4ba22697bbc28fb6c0e3caf4ec16a702de09ac2f8b1c40a'}
+  - {seq: 0, role: markers, filename: assets/KR6v0356_000.markers.yaml, hash: 'sha256:ebf2fe2ccb1d07d516dcc236c6853a8f675634d35f1500322eaba8a2d7e19a90'}
   - {seq: 1, role: markers, filename: assets/KR6v0356_001.markers.yaml, hash: 'sha256:c556fea9a556ed18028d9c8c550771f5edfa34fc8f3ca876c198869315628164'}
   - {seq: 2, role: markers, filename: assets/KR6v0356_002.markers.yaml, hash: 'sha256:adf12421e9a296b45825374e545ff38df57b34326b74e65d0edc7f434527184c'}
   - {seq: 3, role: markers, filename: assets/KR6v0356_003.markers.yaml, hash: 'sha256:c3cd469a9dc3e4bc21edd63a7c7f5dafdcc2f4e89b50245508adcc3bf70bca4f'}
@@ -36,7 +36,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0356_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序文
@@ -46,7 +46,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0356_B_000-mulu-2
     span:
-    - front
+    - body
     - 1361
     - 1361
   label: 本文
@@ -102,7 +102,7 @@ table_of_contents:
   label: 密宗道次第論卷第五
   type: juan
   level: 1
-hash: sha256:6d863705f7b8378786d305733eb2993b9245d76859d5622ad2de5ab5ee59da8f
+hash: sha256:6c4bf465dba20fa323cb7623517a51da7c306811467a118f9d7a825a106fda08
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
